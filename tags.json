@@ -1,6 +1,6 @@
 {
   "standard": "Sticker Tags",
-  "version": "1.2",
+  "version": "1.3",
   "url": "https://nav.cc/standards/sticker-tags/",
   "license": "CC-BY-4.0",
   "credit": "Sticker Tags, by Nav.cc (https://nav.cc/standards/sticker-tags/)",
@@ -748,6 +748,30 @@
       },
       "svg": "svg/pending-review.svg",
       "image": "https://nav.cc/sticker-tags/pending-review.svg"
+    },
+    {
+      "tid": 1032,
+      "id": "propaganda",
+      "names": {
+        "en": "Propaganda",
+        "fr": "Propagande",
+        "es": "Propaganda",
+        "ar": "دعاية",
+        "pt": "Propaganda",
+        "ru": "Пропаганда",
+        "de": "Propaganda",
+        "ja": "プロパガンダ",
+        "ko": "선전",
+        "el": "Προπαγάνδα",
+        "zh-Hans": "宣传",
+        "zh-Hant": "宣傳"
+      },
+      "meaning": {
+        "en": "The object is mainly for propaganda.",
+        "zh-Hans": "这个对象以宣传为主要用途。"
+      },
+      "svg": "svg/propaganda.svg",
+      "image": "https://nav.cc/sticker-tags/propaganda.svg"
     }
   ]
 }
